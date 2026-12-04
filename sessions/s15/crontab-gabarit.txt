@@ -1,0 +1,1 @@
+* * * * * ___ >> /home/apprenti/travaux/s15/rapport.log 2>&1

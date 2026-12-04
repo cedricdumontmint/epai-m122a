@@ -1,0 +1,4 @@
+# Fins de ligne : toujours LF (un script Bash en CRLF ne marche pas sous Linux)
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.txt text eol=lf
